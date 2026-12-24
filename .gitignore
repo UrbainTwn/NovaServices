@@ -1,0 +1,35 @@
+# Secrets et cles
+*.pem
+*.key
+id_*
+.env
+*.vault-pass
+vault_pass*
+secrets.yml
+*.kubeconfig
+kubeconfig
+admin.conf
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+tfplan
+
+# Ansible (inventaire genere automatiquement)
+*.retry
+inventory/hosts.ini
+
+# Sauvegardes
+backups/
+*.tar.gz
+*.sql
+*.snap
+*.db
+
+# Divers
+.DS_Store
+.idea/
+.vscode/
